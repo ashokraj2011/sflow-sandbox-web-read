@@ -3,7 +3,7 @@ initiative:
   id: SF-E-001
   title: One-tap checkout
   branch: SF-E-001
-  leadRepositoryCommit: 79fa51c9030ce45e684783b244979e90462cc877
+  leadRepositoryCommit: dd0898e4034137477628981d88e0b16ba51519cb
 story:
   id: SFLOW-DEMO-READ
   planId: SFLOW-DEMO-READ
