@@ -1,0 +1,15 @@
+version: 1
+epicId: "SF-E-001"
+repositories:
+  api:
+    changeType: modify
+    requirements: [REQ-001, REQ-002]
+    components:
+      - path: src/payments
+        responsibility: Payment intent creation
+  mobile:
+    changeType: modify
+    requirements: [REQ-001]
+    components:
+      - path: src/checkout
+        responsibility: One-tap purchase sheet

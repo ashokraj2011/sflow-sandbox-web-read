@@ -1,0 +1,28 @@
+version: 1
+epicId: "SF-E-001"
+
+requirements:
+  - id: REQ-001
+    statement: "A returning shopper with a stored card can complete a purchase in one tap."
+    priority: Must
+    sources:
+      - sourceId: SRC-60016EF7B243
+        locator: "§Requirements REQ-001"
+  - id: REQ-002
+    statement: "One-tap is offered only where the acquirer permits stored-credential reuse."
+    priority: Must
+    sources:
+      - sourceId: SRC-60016EF7B243
+        locator: "§Requirements REQ-002"
+
+acceptanceCriteria:
+  - id: AC-001
+    requirements: [REQ-001]
+    sources:
+      - sourceId: SRC-60016EF7B243
+        locator: "§Requirements REQ-001"
+  - id: AC-002
+    requirements: [REQ-002]
+    sources:
+      - sourceId: SRC-60016EF7B243
+        locator: "§Requirements REQ-002"

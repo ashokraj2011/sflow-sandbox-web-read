@@ -1,0 +1,101 @@
+version: 1
+initiative:
+  id: SF-E-001
+  title: One-tap checkout
+  branch: SF-E-001
+  leadRepositoryCommit: 79fa51c9030ce45e684783b244979e90462cc877
+story:
+  id: SFLOW-DEMO-READ
+  planId: SFLOW-DEMO-READ
+  workId: SFLOW-DEMO-READ
+  title: Order confirmation view
+  description: As a returning shopper, I want the confirmation to show what was
+    charged, so that I can trust the tap.
+  acceptanceCriteria:
+    - AC-002
+  epicId: EPIC-001
+  epicJiraKey: null
+  jiraKey: null
+  jiraIssueId: null
+  initialJiraKey: null
+  jiraAliases: []
+  idAuthority: local
+  repository: sandbox-web-read
+  parentBranch: main
+  baseCommit: b4e28bee009eeaf15b04789dce3d4ffd45f844ab
+  repositoryMetadata: {}
+  branchCompletionPolicy: pr
+  requiredChecks: []
+  blocking: true
+  suggestedWorkType: feature
+  dependsOn:
+    - story: SFLOW-DEMO-API
+      requiredPhase: implementation-spec
+  requirements:
+    - REQ-002
+  metadata: {}
+  tasks: []
+  parentMode: managed
+governedContext:
+  - id: requirements
+    path: singularity/story-context/SFLOW-DEMO-READ/requirements.md
+    sourcePath: artifacts/epic-requirements/requirements.md
+    sha256: 93cdc96afdeeb6fbba53020f66bd6af4ead48052fae2dda3df7a2d70e0f446e3
+    bytes: 6456
+  - id: traceability
+    path: singularity/story-context/SFLOW-DEMO-READ/traceability.yml
+    sourcePath: artifacts/epic-requirements/traceability.yml
+    sha256: 75cbdba1c5feefab05d60e9b019d383f90f3b980f4f0305cec66d5669700d159
+    bytes: 767
+  - id: impact-analysis
+    path: singularity/story-context/SFLOW-DEMO-READ/impact-analysis.yml
+    sourcePath: artifacts/epic-requirements/impact-analysis.yml
+    sha256: b2a04068b599809e2df10f1424d86574bcc08942aac8d79081109fd91d6c3bbc
+    bytes: 353
+  - id: parent-specification
+    path: singularity/story-context/SFLOW-DEMO-READ/parent-specification.md
+    sourcePath: artifacts/epic-planning/parent-spec.md
+    sha256: 81a3deaa8cc68d2556b0ba4d5a91e34a0f488f1e994ddd4cbb27d9ca4d58be98
+    bytes: 1838
+  - id: story-specification
+    path: singularity/story-context/SFLOW-DEMO-READ/story-specification.md
+    sourcePath: singularity/initiatives/SF-E-001/artifacts/epic-planning/stories/SFLOW-DEMO-READ/story-spec.md
+    sha256: 77948033792857367237e12d151fc921ec76140e4de6a6990d201acd840fcb1c
+    bytes: 160
+approvedArtifacts:
+  - phase: epic-intake
+    output: source-catalog
+    path: artifacts/epic-intake/source-catalog.md
+    sha256: 7e101523adb56b602683c464c3a2f842d383e23b7ee5292206d2d4324e141767
+    generation: 1
+  - phase: epic-requirements
+    output: requirements-specification
+    path: artifacts/epic-requirements/requirements.md
+    sha256: 93cdc96afdeeb6fbba53020f66bd6af4ead48052fae2dda3df7a2d70e0f446e3
+    generation: 1
+  - phase: epic-requirements
+    output: requirements-traceability
+    path: artifacts/epic-requirements/traceability.yml
+    sha256: 75cbdba1c5feefab05d60e9b019d383f90f3b980f4f0305cec66d5669700d159
+    generation: 1
+  - phase: epic-requirements
+    output: impact-analysis
+    path: artifacts/epic-requirements/impact-analysis.yml
+    sha256: b2a04068b599809e2df10f1424d86574bcc08942aac8d79081109fd91d6c3bbc
+    generation: 1
+  - phase: epic-planning
+    output: story-plan
+    path: artifacts/epic-planning/story-plan.yml
+    sha256: 7d14fa599794ce1923a22dced1c5f39ff7d7c1b49825dc463e32e5150c0fc517
+    generation: 1
+  - phase: epic-planning
+    output: parent-specification
+    path: artifacts/epic-planning/parent-spec.md
+    sha256: 81a3deaa8cc68d2556b0ba4d5a91e34a0f488f1e994ddd4cbb27d9ca4d58be98
+    generation: 1
+  - phase: epic-planning
+    output: story-specification-index
+    path: artifacts/epic-planning/story-spec-index.yml
+    sha256: b617904999f11332723a216065378b9969ac700d17477a44a7e50bb786cf3ca4
+    generation: 1
+contracts: []
